@@ -1,0 +1,6 @@
+device_type,total_sessions,avg_completion_pct,avg_watch_duration,avg_retention_score
+Tablet,20109,50.22,61.09,0.4272
+Mobile,19984,50.02,61.18,0.4248
+Desktop,20104,50.01,61.77,0.4244
+Laptop,19800,50.0,61.51,0.4242
+Smart Tv,20003,49.51,62.07,0.4204

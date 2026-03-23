@@ -1,0 +1,5 @@
+subscription_plan,total_users,avg_monthly_spend,total_monthly_revenue,churned_users
+Standard,3448,16.08,55432.51,494
+Premium,3434,15.65,53745.49,515
+Basic,1921,15.13,29069.53,288
+Premium+,986,15.42,15207.28,140

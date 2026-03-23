@@ -1,0 +1,5 @@
+subscription_plan,total_users,churned,churn_rate_pct,avg_monthly_spend
+Basic,1921,288,14.99,15.13
+Premium,3434,515,15.0,15.65
+Premium+,986,140,14.2,15.42
+Standard,3448,494,14.33,16.08
